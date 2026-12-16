@@ -1,1 +1,7 @@
-{"error": "Your queries are permanently banned from overpass-api.de. Please install your own Overpass API or use a commercial service. Do not contact administrators or Fossgis about this ban! We have no bandwidth to spare."}
+<html>
+<head><title>406 Not Acceptable</title></head>
+<body>
+<center><h1>406 Not Acceptable</h1></center>
+<hr><center>nginx</center>
+</body>
+</html>
